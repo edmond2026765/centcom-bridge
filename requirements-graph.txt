@@ -1,0 +1,6 @@
+# Optional graph engine — install by switching Railway to this file's contents.
+# Build with: pip install -r requirements-graph.txt
+# If the native deps of semantica[graph-embeddings] fail on Railway, keep the base
+# requirements.txt: every endpoint keeps working, /health reports semantica: false.
+-r requirements.txt
+semantica[graph-embeddings]==0.7.0
